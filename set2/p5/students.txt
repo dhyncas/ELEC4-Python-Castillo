@@ -1,0 +1,5 @@
+26-LN-0001|Rachelle Tanner|BSIT A|92.0
+26-LN-0002|Eugene Castro|BSIT B|90.5
+26-LN-0003|Daniela Stranner|BSIT A|95.0
+26-LN-0004|Lourence Ramos|BSIT A|95.0
+26-LN-0005|Janice Dela Cruz|BSCS A|91.0
