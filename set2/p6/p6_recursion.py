@@ -23,17 +23,30 @@ def fibonacci(n):
     #Recursive CAse: add the two prev Fibonnaci numbers
     return fibonacci(n-1) + fibonacci(n-2)   
 
+#SUM NUMBERS
+#Function to calculate the sum from 1 to n using recursion
+
+def sum_numbers(n):
+    #Base case: the sum of 0 is 0
+    if n == 0:
+        return 0
+
+    #Recursive case: add n to the sum of (n-1)
+    return n + sum_numbers(n - 1)
+
+
 #Main program
 def main():
     while True:    
         print("\n----- RECURSION TOOLkit -----")
         print("1. Calculate Factorial")
         print("2. Fibonacci Sequence")
-        print("3. Exit")
+        print("3. Sum of Numbers")
+        print("4. Exit")
 
-        choice = input("Enter your choice (1-3): ")
+        choice = input("Enter your choice (1-4): ")
 
-    #FACTORIAL    
+#FACTORIAL    
         if choice == "1":
             try:
                 num = int (input("Enter a whole number: "))
@@ -46,7 +59,7 @@ def main():
             except ValueError:
                 print("Invalid input. Please enter a whole number.")
 
-    #FIBONNACI
+#FIBONNACI
         elif choice == "2":
             try:
                 number = int(input("Enter how many Fibonacci terms you want to display: "))
@@ -61,13 +74,30 @@ def main():
                     print()  # For a new line after the sequence
             except ValueError:
                 print("Invalid input. Please enter a whole number. ")
-                    
+
+#SUM NUMBERS
         elif choice == "3":
+            try: 
+                num = int(input("Enter a whole number: "))
+
+                if num < 0:
+                    print("Please enter a non-negative integer.")
+                else:
+                    result = sum_numbers(num)
+                    print(f"The sum of numbers from 1 to {num} is: {result}")
+
+            except ValueError:
+                print("Invalid input. Please enter a whole number.")    
+
+#EXIT
+        elif choice == "4":
             print("Exiting the program. Babush!")
             break
 
         else:
-            print("Invalid choice. Please select 1, 2, or 3.")
+            print("Invalid choice. Please select 1, 2, 3, or 4.")
+
+
 
 if __name__ == "__main__":
     main()
