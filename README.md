@@ -84,3 +84,81 @@ python set1/p4/p4_exceptions.py
 ![Missing file](set1/p4/screenshots/missing_file.png)
 
 ![Invalid menu choice](set1/p4/screenshots/invalid_menu_choice.png)
+
+
+## Set 2 Activities
+
+### P5 - Student Information FIle System
+
+**Description:** Uses file handling to save, display, search, and update student records.
+
+**Folder:** [P5 - Student Informtion File Syetem](set2/p5)
+
+**Run Command:**
+```bash
+python python set2/p5/p5_file_system.py
+```
+
+**Screenshot:**
+
+![P5 Records saved](set2/p5/screenshots/records_saved.png)
+
+![P5 Updated Student](set2/p5/screenshots/updated_student.png)
+
+![P5 Student Search](set2/p5/screenshots/student_search.png)
+
+![P5 Closed and Reopened](set2/p5/screenshots/closed_reopened.png)
+---
+
+### P6 - Recursion Toolkit
+
+**Description:** Python Program containing recursive functions for factorial, Fibonacci, sum of numbers, and search for an item in a list.
+
+**Folder:** [P6 - Recursion Toolkit](set2/p6/)
+
+**Run Command:**
+```bash
+python set2/p6/p6_recursion.py
+```
+
+**Screenshot:**
+
+![P6 Factorial](set2/p6/screenshots/factorial.png)
+
+![P6 Fibonacci](set2/p6/screenshots/Fibonacci.png)
+
+![P6 Sum of Numbers](set2/p6/screenshots/sum_of_num.png)
+
+![P6 Search for an Item](set2/p6/screenshots/search_item.png)
+---
+
+### P7 - Student Management System with Classes
+
+**Description:** A Python school management program that uses classes, objects, methods, and private attribute to manage information.
+
+**Folder:** [P7 - Student Management](set2/p7/)
+
+**Run Command:**
+```bash
+python set2/p7/p7_classes.py
+```
+
+**Screenshots:**
+
+![P7 Program Output](set2/p7/screenshots/p7_program_output.png)
+---
+
+### P8: Inheritance and Polymorphism
+
+**Description:** Program that demonstrates inheritance and polymorphism using a Person class and Student and Teacher child classes.
+
+**Folder:** [P8 - Inheritance and Polymorphism](set2/p8/)
+
+**Run Command:** 
+```bash
+python set2/p8/p8_inheritance.py
+```
+
+#### Screenshots
+
+![P8 Program Output](set2/p8/screenshots/p8_program_output.png)
